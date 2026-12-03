@@ -4,7 +4,7 @@ Site de quiz en direct façon Kahoot, pensé pour le public africain. Stack 100 
 
 ## Avant le premier déploiement
 
-1. Vérifie `ADMIN_WHATSAPP` dans `public/js/fb.js` (utilisé par `/host`) et dans `public/js/config.js` (utilisé par `/teacher`) : numéro WhatsApp avec indicatif, sans `+` ni espaces. Tarif actuel : 500 F par quiz (`PRIX` dans `fb.js`, `PRICE_FCFA` dans `config.js`), jusqu'à 30 questions et 200 joueurs par partie.
+1. Vérifie `ADMIN_WHATSAPP` dans `public/js/fb.js` (utilisé par `/host`) et dans `public/js/config.js` (utilisé par `/teacher`) : numéro WhatsApp avec indicatif, sans `+` ni espaces. Tarif actuel : 500 F par quiz (`PRIX` dans `fb.js`, `PRICE_FCFA` dans `config.js`), jusqu'à 30 questions et 100 joueurs par partie.
 2. Dans Firebase Console, Authentication → Settings → Authorized domains : vérifie que `quizci.web.app` est présent (il l'est par défaut).
 
 ## Déployer (une seule fois, puis à chaque modification)
