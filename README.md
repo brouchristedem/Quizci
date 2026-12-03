@@ -36,11 +36,11 @@ Sans la ligne de commande : colle le contenu de `firestore.rules` dans Firebase 
 
 ## Quotas gratuits à surveiller
 
-Le plan Spark limite Firestore à environ 50 000 lectures et 20 000 écritures par jour. Ce qui coûte, pour une partie de 200 joueurs et 30 questions :
+Le plan Spark limite Firestore à environ 50 000 lectures et 20 000 écritures par jour. Ce qui coûte, pour une partie de 100 joueurs et 30 questions :
 
-- Écritures : 1 par joueur et par question (la réponse) + 1 à l'arrivée, soit environ 6 300. Le classement et les points sont écrits une seule fois par question, dans la fiche du quiz.
-- Lectures : chaque changement de phase (début et fin de question) est lu par chaque joueur, soit environ 12 000, plus environ 6 000 pour l'écran projeté (une lecture par réponse). Les questions sont lues en un seul document (`public/questions`) : 2 lectures par joueur au lieu de 31.
-- Total : environ 19 000 lectures et 6 300 écritures. Deux très grosses parties par jour passent, trois non. Une classe de 40 joueurs et 15 questions en coûte environ 1 400 lectures.
+- Écritures : 1 par joueur et par question (la réponse) + 1 à l'arrivée, soit environ 3 100. Le classement et les points sont écrits une seule fois par question, dans la fiche du quiz.
+- Lectures : chaque changement de phase (début et fin de question) est lu par chaque joueur, soit environ 6 000, plus environ 3 000 pour l'écran projeté (une lecture par réponse). Les questions sont lues en un seul document (`public/questions`) : 2 lectures par joueur au lieu de 31.
+- Total : environ 9 500 lectures et 3 100 écritures. Quatre très grosses parties par jour passent, cinq non. Une classe de 40 joueurs et 15 questions en coûte environ 1 400 lectures.
 
 ## Règles Firestore
 

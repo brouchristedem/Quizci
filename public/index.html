@@ -78,7 +78,7 @@
       <ul>
         <li>Paiement par Wave, sans abonnement</li>
         <li>Jusqu'à 30 questions par quiz</li>
-        <li>Jusqu'à 200 joueurs par partie, gratuits pour eux</li>
+        <li>Jusqu'à 100 joueurs par partie, gratuits pour eux</li>
         <li>Classement en direct et podium</li>
       </ul>
     </div>
@@ -183,7 +183,7 @@ $("#go").onclick = async () => {
   } catch (e) {
     console.error(e);
     showErr(e.taken ? "Ce pseudo est déjà pris, choisis-en un autre."
-      : e.full ? "Cette partie est complète (200 joueurs maximum)."
+      : e.full ? "Cette partie est complète (100 joueurs maximum)."
       : e.code === "permission-denied" ? "Impossible de rejoindre : la partie est complète ou fermée."
       : e.code === "timeout" ? "Connexion trop lente. Vérifie ton réseau puis appuie à nouveau sur Jouer."
       : "Impossible de rejoindre. Vérifie ta connexion et réessaie.");

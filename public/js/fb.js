@@ -11,7 +11,7 @@ export const ADMIN_EMAIL = "brouchristedem@gmail.com";
 export const ADMIN_WHATSAPP = "2250545177571";
 export const PRIX = 500;
 export const MAX_QUESTIONS = 30;
-export const MAX_PLAYERS = 200;
+export const MAX_PLAYERS = 100;
 
 const app = initializeApp({
   apiKey: "AIzaSyDgMHEvSdkgw4YoE42exO_S8Uxaiqbntt8",
